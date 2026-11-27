@@ -13,7 +13,10 @@ S. No.	Components	Specification	Qty.
 UJT is the Uni Junction Transistor. It is a three-terminal device. The three terminals are emitter, base 1 and base 2. The equivalent circuit consists of two resistors, one variable resistor and one fixed resistor. The ratio of internal resistance is referred to as intrinsic stand-off ratio (η). It is defined as the ratio of the variable resistance to the total resistance.
 Due to the existing PN junction, there will be a voltage drop. If voltage is applied to the emitter, the device will not turn on until the input voltage is less than the drop across the diode plus the drop at the variable resistance R1.
 When the device is turned on, holes move from emitter to base resulting in a current flow. Due to the sudden increase in charge concentration in the base region, conductivity increases. This causes a drop at base 1. If we further increase the emitter voltage, the device undergoes saturation. Hence UJT has three operating regions: (i) cut-off region, (ii) negative resistance region and (iii) saturation region.
-4. CIRCUIT DIAGRAM
+4. spices simulation code:
+<img width="1920" height="1080" alt="Screenshot (54)" src="https://github.com/user-attachments/assets/a4339cc1-8543-45c7-9a8b-f613adb4cebe" />
+
+
  
 Reference circuit diagram reproduced from the supplied record.
 5. UJT EQUIVALENT CIRCUIT
@@ -23,21 +26,14 @@ The emitter characteristic is plotted between emitter voltage VE and emitter cur
  
 Reference model graph from the supplied record.
 7. PROCEDURE
-1. Set up the circuit as shown in the circuit diagram.
-2. Give the power supply.
-3. By varying the input power supply, take the values of voltage (VE) and current (IE).
-4. Plot the graph between VE and IE.
-5. Find the intrinsic stand-off ratio from the graph.
-8. FORMULA
-VBB = 12 V
-VP = VD + ηVBB
-Therefore, η = (VP − VD) / VBB
-Find the value of VP from the graph and calculate η. Similarly, determine the intrinsic stand-off ratio for all values of VBB.
+1.Download two files and save in same folder 2.Open LT Spice 3.Go to file--->open UJT_oscillator.cir file 4.Run it 5.Output window will open.In output window go to plot settings---->Add trace--->choose v(e) ,click ok.This is input wave form  6.Now close output window,again run the file,in output window go to plot settings--->Add trace--->choose v(b1) ,this is output waveform.Take snap of both input and output wave form
 9. OBSERVATION
 
 Simulation Results:
 
+<img width="1920" height="1080" alt="Screenshot (51)" src="https://github.com/user-attachments/assets/d5d4f386-3f5c-4f7e-9edf-0cab7674e546" />
 
+<img width="1920" height="1080" alt="Screenshot (53)" src="https://github.com/user-attachments/assets/c2130ff4-dbc1-4f8f-ba8b-ea4b9f223ffc" />
 
 
 For VBB = 5 V and VBB = 8 V
@@ -57,19 +53,8 @@ VE (V)	IE (mA)	VE (V)	IE (mA)
 			
 			
 			
-			
-			
-10. CALCULATION
 
-
-
-For VBB = 5 V:
-Peak voltage, VP = 3.3 V
-Diode voltage, VD = 3.3 − 2.8 = 0.5 V
-η = (VP − VD) / VBB
-η = (3.3 − 0.5) / 5 = 2.8 / 5 = 0.56
-Therefore, η = 0.56
-11. RESULT
+10. RESULT
 The characteristics of UJT were plotted and the intrinsic stand-off ratio was found.
 Intrinsic stand-off ratio, η = 0.56
 Peak voltage, VP = 3.3 V
